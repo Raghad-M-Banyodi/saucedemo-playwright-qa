@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import { InventoryPage } from '../Pages/InventoryPage';
+import { InventoryPage } from '../pages/InventoryPage';
 
 test.describe('Sort Feature', () => {
   let inventoryPage: InventoryPage;

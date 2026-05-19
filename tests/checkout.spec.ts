@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
-import { CartPage } from '../Pages/CartPage';
-import { InventoryPage } from '../Pages/InventoryPage';
-import { CheckoutPage } from '../Pages/CheckoutPage';
+import { CartPage } from '../pages/CartPage';
+import { InventoryPage } from '../pages/InventoryPage';
+import { CheckoutPage } from '../pages/CheckoutPage';
 
 test.describe('Checkout Feature', () => {
   let inventoryPage: InventoryPage;
